@@ -1,6 +1,27 @@
 # What's new in LGA Shot Player
 
-## v1.02 (2026-11-27)
+## v1.03 (2026-12-17)
+
+- **New:** Nuevo modo selector de cuadro (`--pick-frame`) para elegir y exportar un cuadro completo con el color OCIO aplicado desde otra aplicación, en una ventana independiente que no interrumpe tu sesión ni guarda rastros en recientes.
+- **New:** Podés pasar un clip a otro track arrastrándolo hacia arriba o abajo con `Ctrl` (`Cmd` en Mac) —más allá del primer o del último track crea uno nuevo—, y juntar varios clips seleccionados en un solo track con `Merge into Track` del menú del clip.
+- **New:** Cuando un clip tiene varias versiones disponibles, la barra superior del visor muestra un selector para cambiar de versión con el mouse además de `Alt+Up` y `Alt+Down`.
+- **New:** El Shot Player ahora reproduce videos por streaming `http://` y `https://` con búsqueda instantánea en la línea de tiempo y permite abrir pilas de versiones desde otras aplicaciones (`--open-versions`), reutilizando la ventana abierta en Mac y Windows.
+- **Improved:** `Delete` borra todos los clips seleccionados de una vez, y el track se va solo si queda sin clips.
+- **Improved:** Import Clip ofrece Replace Timeline, que cambia todo lo que hay en la ventana por el clip nuevo (se deshace con Ctrl+Z), y suma un track arriba o abajo con las flechas.
+- **Improved:** Con `,` podés seguir moviendo a la izquierda un clip que ya está al principio del timeline: los demás clips se corren a la derecha para hacerle lugar.
+- **Improved:** La regla del timeline queda más limpia al acercar la vista.
+- **Improved:** Exposure, Gamma y Saturation muestran una marca donde vuelve cada ajuste al hacer clic en su nombre.
+- **Improved:** Los EXR abren en ACEScg o en ACES2065-1 según lo que dice su cabecera, aunque la bandera ACES del archivo esté mal puesta.
+- **Improved:** Cuando un archivo no dice en qué espacio de color está, el Input arranca en el último que elegiste para ese tipo de archivo: si siempre ponés los EXR en ACES2065-1, los próximos EXR ya abren así. Sigue marcado como `assumed`.
+- **Improved:** El botón de captura guarda la imagen a la resolución del plano, no a la del visor: un 4K que ves achicado en la ventana se captura en 4K y sin el gris de alrededor. Con zoom, se captura lo que estás viendo.
+- **Fixed:** Al arrastrar un clip pegado a otro, el snap lo deja justo a continuación en vez de pisarle un cuadro.
+- **Fixed:** Abrir un archivo desde el Explorer con el Player abierto lo trae a esa ventana y pregunta cómo sumarlo, en vez de abrir siempre una ventana nueva. (Windows only)
+- **Fixed:** Al prender o apagar un track con las teclas `1`-`9` o con el ojo, el clip seleccionado sigue seleccionado.
+- **Fixed:** Al mover un clip con `,` y `.` el visor muestra enseguida el cuadro que quedó bajo el playhead.
+- **Fixed:** Al abrir un clip con Open in New Window, la imagen ya no parpadea ni queda en negro al pasar de una ventana a otra. (macOS only)
+- **Fixed:** Al prender o apagar un track, el visor conserva la imagen hasta mostrar el cuadro exacto. (macOS only)
+
+## v1.02
 
 - **New:** Máscara de aspecto en el visor: el botón nuevo de la barra la pone al 50 %, al 100 % o la apaga; con `M` pasás por tus aspectos favoritos y con `Shift+M` abrís el menú, donde marcás favoritos con la estrella, los ordenás arrastrándolos y agregás aspectos propios como `2.2:1` o `4096x1716`.
 - **Improved:** En el timeline, cada cuadro ocupa su lugar: un clip de un cuadro o una imagen fija se ve como un bloque con su nombre, y dos clips pegados ya no dejan un hueco entre ellos.
