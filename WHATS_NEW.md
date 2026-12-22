@@ -1,5 +1,9 @@
 # What's new in LGA Shot Player
 
+## v1.04 (2026-12-22)
+
+- **Fixed:** Al cambiar de versión mientras se reproduce, el clip del timeline muestra enseguida el nombre de la versión nueva.
+
 ## v1.03 (2026-12-17)
 
 - **New:** Nuevo modo selector de cuadro (`--pick-frame`) para elegir y exportar un cuadro completo con el color OCIO aplicado desde otra aplicación, en una ventana independiente que no interrumpe tu sesión ni guarda rastros en recientes.
